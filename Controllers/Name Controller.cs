@@ -9,7 +9,7 @@ namespace GitAssignment.Controllers
         [HttpGet]
         public IActionResult Get()
         {
-            return Ok(new { name = "Muhammad Bah" });
+            return Ok(new { name = "Muhammad Bah", message= "Hi welcome to my test repo"});
         }
     }
 }
