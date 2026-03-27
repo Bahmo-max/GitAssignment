@@ -1,0 +1,6 @@
+@GitAssignment_HostAddress = http://localhost:5074
+
+GET {{GitAssignment_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
